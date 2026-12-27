@@ -1,0 +1,102 @@
+/* Cart Design */
+#cart-list {
+    list-style: none;
+    padding: 0;
+}
+
+#cart-list li {
+    background: #fff8ed;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px 0;
+    color: #4b2e16;
+}
+
+#cart-list button {
+    background: #8b4513;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.bill-preview {
+    background: #fff8ed;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    padding: 15px;
+    margin-top: 15px;
+    color: #4b2e16;
+}
+
+#grand-total {
+    color: #8b4513;
+    border-top: 1px solid #d4af37;
+    padding-top: 10px;
+}
+.food-card {
+    background: #fff8ed;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 15px 0;
+    color: #4b2e16;
+    text-align: center;
+}
+
+.food-card img {
+    width: 100%;
+    max-width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.food-card button {
+    background: #8b4513;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.order-section {
+    background: #fff8ed;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+    color: #4b2e16;
+}
+
+.order-section input,
+.order-section textarea,
+.order-section select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #c9a66b;
+    border-radius: 8px;
+    font-size: 16px;
+    background: white;
+    color: #4b2e16;
+}
+
+.order-section textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.order-section button {
+    background: #8b4513;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+}
